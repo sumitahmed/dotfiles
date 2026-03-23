@@ -1,4 +1,4 @@
-# Aesthetic Neovim Config
+# Neovim Config
 
 Modern, dark, and clean Neovim setup with a transparent Rose Pine look, dashboard, fuzzy finder, file explorer, Treesitter, LSP, completion, and formatting.
 
